@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Finance Tracker</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>AI Finance Tracker</h1>
+
+    <div class="card">
+      <input id="name" placeholder="Transaction name"/>
+      <input id="amount" type="number" placeholder="Amount (£)"/>
+      <button onclick="addTransaction()">Add</button>
+    </div>
+
+    <div id="transactions"></div>
+
+    <div class="card">
+      <h3>AI Insight</h3>
+      <p id="insight">No data yet...</p>
+      <button onclick="analyze()">Analyze My Spending</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
